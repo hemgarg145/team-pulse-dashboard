@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# Team Pulse Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🚀 Project Overview
 
-## Available Scripts
+The Team Pulse Dashboard is a productivity monitoring and task management tool built for an internal team. [cite_start]It features distinct views tailored to two user roles: **Team Leads** and **Team Members**[cite: 5, 6]. [cite_start]All application state is managed globally and in real-time using Redux Toolkit[cite: 7].
 
-In the project directory, you can run:
+[cite_start]This project demonstrates proficiency in building a robust, modern front-end application with conditional rendering and complex state logic, fully adhering to the assignment requirements[cite: 9].
 
-### `npm start`
+### Key Functionalities Implemented
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Feature | Description | Status |
+| :--- | :--- | :--- |
+| **Role Switching** | [cite_start]Toggles the entire UI between the **Team Lead** and **Team Member** dashboards[cite: 13]. | Complete |
+| **Status Monitoring** | [cite_start]Members update their live working status (Working, Break, Meeting, Offline)[cite: 17, 26]. [cite_start]Leads monitor all member statuses and see a summary[cite: 17, 18]. | Complete |
+| **Task Management** | [cite_start]Leads assign new tasks to members, and members update task progress with a progress bar and increment/decrement buttons[cite: 19, 30]. | Complete |
+| **Filtering & Sorting** | [cite_start]Leads can filter members by status and sort by the number of active tasks[cite: 22, 23]. | Complete |
+| **Redux Toolkit** | [cite_start]All state is managed globally using `createSlice`, `configureStore`, `useSelector`, and `useDispatch`[cite: 7, 10, 31, 32]. | Complete |
+| **Chart Visualization (Bonus)** | [cite_start]Uses **Recharts** or **Chart.js** to display a real-time Pie Chart showing the distribution of team member statuses[cite: 84]. | Complete |
+| **Dark Mode (Bonus)** | [cite_start]A toggle allows users to switch between Light and Dark themes for improved viewing comfort[cite: 85]. | Complete |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 💻 Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+[cite_start]The project was implemented using the following core technologies[cite: 3]:
 
-### `npm run build`
+* **Framework:** React (Functional Components and Hooks)
+* **State Management:** Redux Toolkit
+* [cite_start]**Styling:** Plain CSS for a custom, card-based dashboard design[cite: 10, 91].
+* [cite_start]**Data Visualization:** [Recharts](http://recharts.org/en-US/) or [Chart.js](https://www.chartjs.org/)[cite: 3].
+* **Environment:** Create React App (CRA)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Setup and Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Follow these steps to get the project running on your local development machine.
 
-### `npm run eject`
+### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Ensure you have a recent version of **Node.js** (which includes npm) installed.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Installation Steps
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1.  **Clone the Repository:**
+    ```bash
+    git clone [YOUR_REPOSITORY_URL]
+    cd team-pulse-dashboard
+    ```
+2.  **Install Dependencies:**
+    Install all required packages, including Redux Toolkit and Recharts.
+    ```bash
+    npm install
+    ```
+3.  **Run the Application:**
+    Start the development server. The dashboard will automatically open in your browser at `http://localhost:3000`.
+    ```bash
+    npm start
+    ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Usage Guide
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1.  **Select User:** Use the **dropdown menu** in the header to select which team member is currently "logged in."
+2.  [cite_start]**Switch View:** Use the **"Switch to [Role] View"** button to toggle between the **Team Lead** and **Team Member** interfaces[cite: 12, 13].
+3.  **Test Real-Time Updates:** Assign a task as a Lead, then switch to the assigned Member's view to verify the task appears instantly.
