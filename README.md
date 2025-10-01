@@ -2,32 +2,31 @@
 
 ## 🚀 Project Overview
 
-The Team Pulse Dashboard is a productivity monitoring and task management tool built for an internal team. [cite_start]It features distinct views tailored to two user roles: **Team Leads** and **Team Members**[cite: 5, 6]. [cite_start]All application state is managed globally and in real-time using Redux Toolkit[cite: 7].
+The Team Pulse Dashboard is a productivity monitoring and task management tool built for an internal team. It features distinct views tailored to two user roles: **Team Leads** and **Team Members**. All application state is managed globally and in real-time using Redux Toolkit.
 
-[cite_start]This project demonstrates proficiency in building a robust, modern front-end application with conditional rendering and complex state logic, fully adhering to the assignment requirements[cite: 9].
+This project demonstrates proficiency in building a robust, modern front-end application with conditional rendering and complex state logic, fully adhering to the assignment requirements.
 
 ### Key Functionalities Implemented
 
 | Feature | Description | Status |
 | :--- | :--- | :--- |
-| **Role Switching** | [cite_start]Toggles the entire UI between the **Team Lead** and **Team Member** dashboards[cite: 13]. | Complete |
-| **Status Monitoring** | [cite_start]Members update their live working status (Working, Break, Meeting, Offline)[cite: 17, 26]. [cite_start]Leads monitor all member statuses and see a summary[cite: 17, 18]. | Complete |
+| **Role Switching** | Toggles the entire UI between the **Team Lead** and **Team Member** dashboards. | Complete |
+| **Status Monitoring** | Members update their live working status (Working, Break, Meeting, Offline). Leads monitor all member statuses and see a summary. | Complete |
 | **Task Management** | [cite_start]Leads assign new tasks to members, and members update task progress with a progress bar and increment/decrement buttons[cite: 19, 30]. | Complete |
-| **Filtering & Sorting** | [cite_start]Leads can filter members by status and sort by the number of active tasks[cite: 22, 23]. | Complete |
-| **Redux Toolkit** | [cite_start]All state is managed globally using `createSlice`, `configureStore`, `useSelector`, and `useDispatch`[cite: 7, 10, 31, 32]. | Complete |
-| **Chart Visualization (Bonus)** | [cite_start]Uses **Recharts** or **Chart.js** to display a real-time Pie Chart showing the distribution of team member statuses[cite: 84]. | Complete |
-| **Dark Mode (Bonus)** | [cite_start]A toggle allows users to switch between Light and Dark themes for improved viewing comfort[cite: 85]. | Complete |
+| **Filtering & Sorting** | [cite_start]Leads can filter members by status and sort by the number of active tasks | Complete |
+| **Redux Toolkit** | All state is managed globally using `createSlice`, `configureStore`, `useSelector`, and `useDispatch`. | Complete |
+| **Chart Visualization (Bonus)** | Uses **Recharts** or **Chart.js** to display a real-time Pie Chart showing the distribution of team member statuses. | Complete |
+| **Dark Mode (Bonus)** | A toggle allows users to switch between Light and Dark themes for improved viewing comfort. | Complete |
 
 ---
 
 ## 💻 Tech Stack
-
-[cite_start]The project was implemented using the following core technologies[cite: 3]:
+The project was implemented using the following core technologies
 
 * **Framework:** React (Functional Components and Hooks)
 * **State Management:** Redux Toolkit
-* [cite_start]**Styling:** Plain CSS for a custom, card-based dashboard design[cite: 10, 91].
-* [cite_start]**Data Visualization:** [Recharts](http://recharts.org/en-US/) or [Chart.js](https://www.chartjs.org/)[cite: 3].
+  **Styling:** Plain CSS for a custom, card-based dashboard design.
+* **Data Visualization:** [Recharts](http://recharts.org/en-US/) or [Chart.js](https://www.chartjs.org/).
 * **Environment:** Create React App (CRA)
 
 ---
